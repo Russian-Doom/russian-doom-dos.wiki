@@ -1,5 +1,5 @@
 # Welcome to Russian Doom for DOS Wiki!
 
-### Chose your language:
+### Choose your language:
 ### [English](Changelog)
 ### [Русский](История-изменений)
